@@ -82,8 +82,9 @@ FF 100% no transparent
     --inactive-tab-hover-background-color: #525252;
     --inactive-tab-text-color: #bbb;
 
+    /* scrollbar: keep the thumb visible even when it is not hovered */
     --scrollbar-border-color: #666;
-    --scrollbar-background-color: #202124DD;
+    --scrollbar-background-color: #888;
     --tooltip-background-color: #202124EE;
     --link-color: lightskyblue;
 
@@ -206,4 +207,9 @@ div.note-book-card {
 
 #root-widget > div:nth-child(2) > div.component {
     background-color: #202124AA !important;
+}
+
+/* scrollbar thumb: a bit brighter when hovered (legacy WebKit engines) */
+::-webkit-scrollbar-thumb:hover {
+    background-color: #aaa;
 }
